@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hola, soy Malthael
 
-<!--
-**Malthael-Arch/Malthael-Arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+También conocido como Vertux, me gusta el anime y los videojuegos. Me encanta el Hardware Viejo y Nuevo aunque me encanta la estetica Retro, Me encanta reparar dispositivos electronicos. Utilizo Arch Linux
+y soy un amante del open source.
 
-Here are some ideas to get you started:
+Arch · KISS · RTFM
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Filosofia
+
+También me encanta la filosofia, tiendo a leer autores como Arthur schopenhauer, Franz Kafka, Friedrich Nietzsche, Séneca, Descartes, Platón, Aristoteles, Albert Camus, Marco Aurelio, Fiódor Dostoyevski entre otros autores
+
+## Componentes
+
+Mi PC actual cuenta con: Ryzen 5 5600g, Asrock A320M, SSD NVMe M.2 500GB, 16GB RAM DUAL CHANNEL 3200 MHZ, Fuente de Poder 500W 80 PLUS BRONZE y X2 HDD 500GB
+
+Se que es algo basico sobre todo por sus graficos integrados VEGA 7, pero no lo subestimen, me a funcionado en variedad de juegos actuales a 30 FPS, Actualmente tengo intención de venderla y comprarme algo mejor.
