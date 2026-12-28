@@ -17,8 +17,6 @@ Mi PC actual cuenta con: Ryzen 5 5600g, Asrock A320M, SSD NVMe M.2 500GB, 16GB R
 
 Se que es algo basico sobre todo por sus graficos integrados VEGA 7, pero no lo subestimen, me a funcionado en variedad de juegos actuales a 30 FPS, Actualmente tengo intención de venderla y comprarme algo mejor.
 
----
-
 ## Anime/Manga
 
 Como mensione antes, me apaciona bastante el Anime y Manga, e llegado a ir a varias convenciones.
@@ -32,8 +30,6 @@ Algunos Animes que disfrute: Vinland Saga, Gachiakuta, Mob Psycho 100, Death Not
 Estos son algunos de los animes que vi y me fui acordando recomiendo todos son bastante buenos (al principio pensaba simplemente poner anime pero termine añadiendo algunas peliculas de anime)
 
 ## Videojuegos
-
----
 
 GTA VI, GTA V, GTA IV, GTA VICE CITY, GTA SAN ANDREAS, CYBERPUNK 2077, THE WITCHER 3, RESIDENT EVIL 2 REMAKE, RESIDENT EVIL 4 REMAKE, RESIDENT EVIL REQUIEM, ZELDA OCARINA OF TIME REMAKE, MINECRAFT, TERRARIA, SEKIRO, BLOODBORNE, ELDEN RING, DARK SOULS 1, DARK SOULS 2, DARK SOULS 3, THE LAST OF US 1, THE LAST OF US 2, GOD OF WAR III, GOD OF WAR (2018), GOD OF WAR RAGNAROK, STARDEW VALLEY, RED DEAD REDEPTION II, RED DEAD REDEPTION I, THE FOREST, SONS OF THE FOREST, SPIDERMAN, SPIDERMAN 2, SPIDERMAN MILES MORALES, FORZA HORIZON 5, HOLLOW KNIGHT, HOLLOW KNIGHT SILKSON, WOLFWESTEIN 2, DAYS GONE, NIER AUTOMATA, DRUKENN GODNESS REFLUX, DEVIL MAY CRY 5, SHADOW OF THE COLLOSOUS, CUPHEAD, YANDERE SIMULATOR, DOKI DOKI LITERATURE CLUB, NEEDY GIRL STREAMER OVERDOSE, DOOM ETERNAL, BLASPHEMUS I, BLASPHEMUS II
 
