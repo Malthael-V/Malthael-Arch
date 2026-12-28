@@ -29,4 +29,7 @@ GTA VI, GTA V, GTA IV, GTA VICE CITY, GTA SAN ANDREAS, CYBERPUNK 2077, THE WITCH
 
 Estos son algunos de los que jugue y me gustaron, la mayoria los jugue en la PC aunque algunos los jugue en una ps5 (prestada) como es el caso de GTA VI y Resident Evil Requiem, y el Zelda Ocarina Of Time Remake lo intente correr en mi PC pero le costaba bastante asi que opte por pedir una switch 2 prestada.
 
+## Personal
+
+Tengo 18 años, aunque no lo parezca si tengo vida social y salgo a tocar pasto, mucha gente cuando me conoce por alguna razón piensq que se dibujar (Spoiler: Dibujo Horrible), aunque me encantaria aprender.
 
