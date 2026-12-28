@@ -41,6 +41,8 @@ Una frase que me encanta:
 
 Soy una persona muy curiosa siempre buscando aprender algo nuevo, aun asi me considero un ignorante.
 
+MBTI: INTP
+
 ## Objetivos
 
 Termine creando esa cuenta de instagram con el objetivo de compartir las cosas que me apasionan sin sentirme juzgado al apoyarne en el anonimato igual que la cuenta de tiktok, en este github publicare varios proyectos personales. Quizas en las redes sociales termine posteado algunas cosas sobre mi dia a dia.
