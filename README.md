@@ -14,3 +14,19 @@ También me encanta la filosofia, tiendo a leer autores como Arthur schopenhauer
 Mi PC actual cuenta con: Ryzen 5 5600g, Asrock A320M, SSD NVMe M.2 500GB, 16GB RAM DUAL CHANNEL 3200 MHZ, Fuente de Poder 500W 80 PLUS BRONZE y X2 HDD 500GB
 
 Se que es algo basico sobre todo por sus graficos integrados VEGA 7, pero no lo subestimen, me a funcionado en variedad de juegos actuales a 30 FPS, Actualmente tengo intención de venderla y comprarme algo mejor.
+
+## Anime/Manga
+
+Como mensione antes, me apaciona bastante el Anime y Manga, e llegado a ir a varias convenciones.
+
+Algunos Animes que disfrute: Vinland Saga, Gachiakuta, Mob Psycho 100, Death Note, Another, Attack on Titan, Bocchi The Rock, Black Clover, Call Of The Night, Chainsaw Man, Chainsmoker Cat, Naruto, Cyberpunk Edgerunners, Dan Da Dan, Darling In The Franxx, Demon Slayer, Elfen Lied, Frieren, Hell's Paradise, Irina The Vampire Cosmonaut, Jujutsu Kaisen, K-ON, Konosuba, Silent Voice, Parasyte, Serial Experiments Lain, Monster, Solo Leveling, I Want to Eat Your Pancreas, Shikimori No Just A Cutie, Mushoku Tensei, Look Back, Your Name.
+
+Estos son algunos de los animes que vi y me fui acordando recomiendo todos son bastante buenos (al principio pensaba simplemente poner anime pero termine añadiendo algunas peliculas de anime)
+
+## Video Juegos
+
+GTA VI, GTA V, GTA IV, GTA VICE CITY, GTA SAN ANDREAS, CYBERPUNK 2077, THE WITCHER 3, RESIDENT EVIL 2 REMAKE, RESIDENT EVIL 4 REMAKE, RESIDENT EVIL REQUIEM, ZELDA OCARINA OF TIME REMAKE, MINECRAFT, TERRARIA, SEKIRO, BLOODBORNE, ELDEN RING, DARK SOULS 1, DARK SOULS 2, DARK SOULS 3, THE LAST OF US 1, THE LAST OF US 2, GOD OF WAR III, GOD OF WAR (2018), GOD OF WAR RAGNAROK, STARDEW VALLEY, RED DEAD REDEPTION II, RED DEAD REDEPTION I, THE FOREST, SONS OF THE FOREST, SPIDERMAN, SPIDERMAN 2, SPIDERMAN MILES MORALES, FORZA HORIZON 5, HOLLOW KNIGHT, HOLLOW KNIGHT SILKSON, WOLFWESTEIN 2, DAYS GONE, NIER AUTOMATA, DRUKENN GODNESS REFLUX, DEVIL MAY CRY 5, SHADOW OF THE COLLOSOUS, CUPHEAD, YANDERE SIMULATOR, DOKI DOKI LITERATURE CLUB, NEEDY GIRL STREAMER OVERDOSE, DOOM ETERNAL, BLASPHEMUS I, BLASPHEMUS II
+
+Estos son algunos de los que jugue y me gustaron, la mayoria los jugue en la PC aunque algunos los jugue en una ps5 (prestada) como es el caso de GTA VI y Resident Evil Requiem, y el Zelda Ocarina Of Time Remake lo intente correr en mi PC pero le costaba bastante asi que opte por pedir una switch 2 prestada.
+
+
