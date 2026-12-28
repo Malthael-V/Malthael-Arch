@@ -31,5 +31,12 @@ Estos son algunos de los que jugue y me gustaron, la mayoria los jugue en la PC 
 
 ## Personal
 
-Tengo 18 años, aunque no lo parezca si tengo vida social y salgo a tocar pasto, mucha gente cuando me conoce por alguna razón piensq que se dibujar (Spoiler: Dibujo Horrible), aunque me encantaria aprender.
+Tengo 18 años, aunque no lo parezca si tengo vida social y salgo a tocar pasto, mucha gente cuando me conoce por alguna razón piensa que se dibujar (Spoiler: Dibujo Horrible), aunque me encantaria aprender.
 
+Una frase que me encanta:
+
+"Si vemos más lejos es por estar a hombros de gigantes, la capacidad de unir mentes en un ente pensante, porque nuestro todo es más que la suma de nuestras partes."
+
+~ Ozelot
+
+Soy una persona muy curiosa siempre buscando aprender algo nuevo, aun asi me considero un ignorante.
