@@ -1,75 +1,42 @@
 ## Hola, soy Malthael
 
-También conocido como **Vertux**. Me gusta el anime, los videojuegos y reparar dispositivos electrónicos. Me apasiona el hardware tanto viejo como nuevo, aunque tengo una debilidad especial por la estética retro. Utilizo **Arch Linux** y soy un amante del *open source*.
+También conocido como Vertux, me gusta el anime y los videojuegos. Me encanta el Hardware Viejo y Nuevo aunque me encanta la estetica Retro, Me encanta reparar dispositivos electronicos. Utilizo Arch Linux
+y soy un amante del open source.
 
-`Arch` · `KISS` · `RTFM`
+Arch · KISS · RTFM
 
----
+## Filosofia
 
-## Filosofía
-
-También me encanta la filosofía. Suelo leer a autores como Arthur Schopenhauer, Franz Kafka, Friedrich Nietzsche, Séneca, René Descartes, Platón, Aristóteles, Albert Camus, Marco Aurelio y Fiódor Dostoyevski, entre otros.
-
----
+También me encanta la filosofia, tiendo a leer autores como Arthur schopenhauer, Franz Kafka, Friedrich Nietzsche, Séneca, Descartes, Platón, Aristoteles, Albert Camus, Marco Aurelio, Fiódor Dostoyevski entre otros autores
 
 ## Componentes
 
-Mi PC actual cuenta con:
+Mi PC actual cuenta con: Ryzen 5 5600g, Asrock A320M, SSD NVMe M.2 500GB, 16GB RAM DUAL CHANNEL 3200 MHZ, Fuente de Poder 500W 80 PLUS BRONZE y X2 HDD 500GB
 
-* **CPU:** Ryzen 5 5600G
-* **Motherboard:** ASRock A320M
-* **RAM:** 16GB Dual Channel 3200 MHz
-* **Almacenamiento:** SSD NVMe M.2 500GB + 2x HDD 500GB
-* **Fuente:** 500W 80 Plus Bronze
+Se que es algo basico sobre todo por sus graficos integrados VEGA 7, pero no lo subestimen, me a funcionado en variedad de juegos actuales a 30 FPS, Actualmente tengo intención de venderla y comprarme algo mejor.
 
-Sé que es algo básico, sobre todo por sus gráficos integrados Vega 7, pero no la subestimen: me ha funcionado en una gran variedad de juegos actuales a 30 FPS. Actualmente tengo la intención de venderla y armarme algo mejor.
+## Anime/Manga
 
----
+Como mensione antes, me apaciona bastante el Anime y Manga, e llegado a ir a varias convenciones.
 
-## Anime y Manga
+Algunos Animes que disfrute: Vinland Saga, Gachiakuta, Mob Psycho 100, Death Note, Another, Attack on Titan, Bocchi The Rock, Black Clover, Call Of The Night, Chainsaw Man, Chainsmoker Cat, Naruto, Cyberpunk Edgerunners, Dan Da Dan, Darling In The Franxx, Demon Slayer, Elfen Lied, Frieren, Hell's Paradise, Irina The Vampire Cosmonaut, Jujutsu Kaisen, K-ON, Konosuba, Silent Voice, Parasyte, Serial Experiments Lain, Monster, Solo Leveling, I Want to Eat Your Pancreas, Shikimori No Just A Cutie, Mushoku Tensei, Look Back, Your Name.
 
-Como mencioné antes, me apasiona bastante el anime y el manga; incluso he llegado a ir a varias convenciones. Estos son algunos de los que disfruté y recomiendo (al principio pensaba poner solo series, pero terminé sumando algunas películas):
+Estos son algunos de los animes que vi y me fui acordando recomiendo todos son bastante buenos (al principio pensaba simplemente poner anime pero termine añadiendo algunas peliculas de anime)
 
-<details>
-<summary><b>Ver lista de anime y películas (33 títulos)</b></summary>
-<br>
+## Video Juegos
 
-* Vinland Saga · Gachiakuta · Mob Psycho 100 · Death Note · Another
-* Attack on Titan · Bocchi The Rock! · Black Clover · Call of the Night
-* Chainsaw Man · Chainsmoker Cat · Naruto · Cyberpunk: Edgerunners
-* Dan Da Dan · Darling in the FranXX · Demon Slayer · Elfen Lied
-* Frieren · Hell's Paradise · Irina: The Vampire Cosmonaut · Jujutsu Kaisen
-* K-ON! · KonoSuba · A Silent Voice · Parasyte
-* Serial Experiments Lain · Monster · Solo Leveling · I Want to Eat Your Pancreas
-* Shikimori's Not Just a Cutie · Mushoku Tensei · Look Back · Your Name.
+GTA VI, GTA V, GTA IV, GTA VICE CITY, GTA SAN ANDREAS, CYBERPUNK 2077, THE WITCHER 3, RESIDENT EVIL 2 REMAKE, RESIDENT EVIL 4 REMAKE, RESIDENT EVIL REQUIEM, ZELDA OCARINA OF TIME REMAKE, MINECRAFT, TERRARIA, SEKIRO, BLOODBORNE, ELDEN RING, DARK SOULS 1, DARK SOULS 2, DARK SOULS 3, THE LAST OF US 1, THE LAST OF US 2, GOD OF WAR III, GOD OF WAR (2018), GOD OF WAR RAGNAROK, STARDEW VALLEY, RED DEAD REDEPTION II, RED DEAD REDEPTION I, THE FOREST, SONS OF THE FOREST, SPIDERMAN, SPIDERMAN 2, SPIDERMAN MILES MORALES, FORZA HORIZON 5, HOLLOW KNIGHT, HOLLOW KNIGHT SILKSON, WOLFWESTEIN 2, DAYS GONE, NIER AUTOMATA, DRUKENN GODNESS REFLUX, DEVIL MAY CRY 5, SHADOW OF THE COLLOSOUS, CUPHEAD, YANDERE SIMULATOR, DOKI DOKI LITERATURE CLUB, NEEDY GIRL STREAMER OVERDOSE, DOOM ETERNAL, BLASPHEMUS I, BLASPHEMUS II
 
-</details>
+Estos son algunos de los que jugue y me gustaron, la mayoria los jugue en la PC aunque algunos los jugue en una ps5 (prestada) como es el caso de GTA VI y Resident Evil Requiem, y el Zelda Ocarina Of Time Remake lo intente correr en mi PC pero le costaba bastante asi que opte por pedir una switch 2 prestada.
 
----
+## Personal
 
-## Videojuegos
+Tengo 18 años, aunque no lo parezca si tengo vida social y salgo a tocar pasto, mucha gente cuando me conoce por alguna razón piensa que se dibujar (Spoiler: Dibujo Horrible), aunque me encantaria aprender.
 
-La mayoría los jugué en PC, aunque algunos como *GTA VI* y *Resident Evil Requiem* los jugué en una PS5 (prestada). Con *Zelda: Ocarina of Time Remake* intenté correrlo en mi PC, pero le costaba bastante, así que opté por pedir una Switch 2 prestada.
+Una frase que me encanta:
 
-<details>
-<summary><b>Ver lista de videojuegos</b></summary>
-<br>
+"Si vemos más lejos es por estar a hombros de gigantes, la capacidad de unir mentes en un ente pensante, porque nuestro todo es más que la suma de nuestras partes."
 
-* **Saga GTA:** Vice City · San Andreas · IV · V · VI
-* **Soulsborne & Acción:** Sekiro · Bloodborne · Elden Ring · Dark Souls 1, 2 y 3 · Devil May Cry 5 · NieR: Automata · Blasphemous I & II · Hollow Knight · Silksong
-* **Aventura & Mundo Abierto:** The Witcher 3 · Cyberpunk 2077 · Red Dead Redemption I & II · The Last of Us 1 & 2 · God of War III, (2018) & Ragnarök · Shadow of the Colossus · Days Gone · Zelda: Ocarina of Time Remake
-* **Survival Horror & Shooters:** Resident Evil 2 Remake · Resident Evil 4 Remake · Resident Evil Requiem · DOOM Eternal · Wolfenstein II · The Forest · Sons of the Forest
-* **Otros favoritos:** Minecraft · Terraria · Stardew Valley · Forza Horizon 5 · Spider-Man, Miles Morales & 2 · Cuphead · Doki Doki Literature Club · Needy Streamer Overload · Yandere Simulator · Drunken Goddess Reflux
+~ Ozelot
 
-</details>
-
----
-
-## Sobre mí
-
-Tengo 18 años. Aunque no lo parezca, sí tengo vida social y salgo a tocar pasto. Mucha gente, cuando me conoce, por alguna razón piensa que sé dibujar *(spoiler: dibujo horrible)*, aunque me encantaría aprender.
-
-Soy una persona muy curiosa, siempre buscando aprender algo nuevo; aun así, me considero un ignorante.
-
-> *"Si vemos más lejos es por estar a hombros de gigantes, la capacidad de unir mentes en un ente pensante, porque nuestro todo es más que la suma de nuestras partes."*  
-> — **Ozelot**
+Soy una persona muy curiosa siempre buscando aprender algo nuevo, aun asi me considero un ignorante.
